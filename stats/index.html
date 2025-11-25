@@ -1,0 +1,876 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../logic/">
+      
+      
+        <link rel="next" href="../mechanics/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Stats - ChoiceScript Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#part-4-the-stats-screen" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="ChoiceScript Docs" class="md-header__button md-logo" aria-label="ChoiceScript Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ChoiceScript Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Stats
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="ChoiceScript Docs" class="md-nav__button md-logo" aria-label="ChoiceScript Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ChoiceScript Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stats
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stats
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#9-building-the-character-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Building the Character Sheet
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Building the Character Sheet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-stat_chart-command" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The *stat_chart Command
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#visual-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Visual Types
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Visual Types">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-text-text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Text (text)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-percent-percent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Percent (percent)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-opposed-pair-opposed_pair" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Opposed Pair (opposed_pair)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#conditional-stats-hiding-spoilers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conditional Stats (Hiding Spoilers)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#formatting-the-stats-screen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Formatting the Stats Screen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#common-pitfalls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Pitfalls
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mechanics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../publishing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Publishing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#9-building-the-character-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Building the Character Sheet
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Building the Character Sheet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-stat_chart-command" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The *stat_chart Command
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#visual-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Visual Types
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Visual Types">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-text-text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Text (text)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-percent-percent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Percent (percent)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-opposed-pair-opposed_pair" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Opposed Pair (opposed_pair)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#conditional-stats-hiding-spoilers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conditional Stats (Hiding Spoilers)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#formatting-the-stats-screen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Formatting the Stats Screen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#common-pitfalls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Pitfalls
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="part-4-the-stats-screen">Part 4: The Stats Screen</h1>
+<p>In most games, players need to check their health, inventory, or personality alignment. In ChoiceScript, this is handled entirely within a specific file named <code>choicescript_stats.txt</code>.</p>
+<h2 id="9-building-the-character-sheet">9. Building the Character Sheet</h2>
+<p>Unlike your scene files (chapters), the stats file is <strong>stateless</strong>. This means the code inside <code>choicescript_stats.txt</code> runs fresh every single time the player clicks the "Show Stats" button.</p>
+<h3 id="the-stat_chart-command">The <code>*stat_chart</code> Command</h3>
+<p>To display stats visually, you must wrap them in a <code>*stat_chart</code> command. You can have multiple charts in the file (e.g., one for Attributes, one for Relationships).</p>
+<p><strong>Basic Syntax:</strong></p>
+<pre><code class="language-choicescript">*stat_chart
+    type variable_name
+    type variable_name
+</code></pre>
+<h3 id="visual-types">Visual Types</h3>
+<p>There are three primary ways to display data to the player.</p>
+<h4 id="1-text-text">1. Text (<code>text</code>)</h4>
+<p>This displays the value exactly as it is. It is best used for Strings (Names, Titles) or simple numbers (Gold, Ammo).</p>
+<pre><code class="language-choicescript">*stat_chart
+    text player_name
+    text gold
+</code></pre>
+<ul>
+<li><em>Output:</em><ul>
+<li>Arthur</li>
+<li>50</li>
+</ul>
+</li>
+</ul>
+<p><strong>Custom Labels:</strong>
+By default, ChoiceScript creates a label based on the variable name (capitalizing the first letter). If you want to change the label text, use strings.</p>
+<pre><code class="language-choicescript">*stat_chart
+    text player_name Name
+    text gold Gold Coins
+</code></pre>
+<ul>
+<li><em>Output:</em><ul>
+<li>Name: Arthur</li>
+<li>Gold Coins: 50</li>
+</ul>
+</li>
+</ul>
+<h4 id="2-percent-percent">2. Percent (<code>percent</code>)</h4>
+<p>This creates a visual progress bar that fills up from 0% to 100%. It is best used for skills or health.</p>
+<ul>
+<li><strong>Requirement:</strong> The variable must be a number between 0 and 100.</li>
+</ul>
+<pre><code class="language-choicescript">*stat_chart
+    percent strength
+    percent intelligence
+</code></pre>
+<ul>
+<li><em>Output:</em> A bar labeled "Strength" filled to the appropriate percentage.</li>
+</ul>
+<h4 id="3-opposed-pair-opposed_pair">3. Opposed Pair (<code>opposed_pair</code>)</h4>
+<p>This is the signature Choice of Games mechanic. It displays a single bar with two labels on opposite ends (e.g., "Stoic" vs. "Emotional").</p>
+<ul>
+<li><strong>How it works:</strong> You only track <strong>one</strong> variable. The game calculates the opposite automatically.</li>
+<li><strong>The Math:</strong> If your variable <code>stoic</code> is 70, the bar will be 70% filled toward "Stoic" and 30% filled toward "Emotional."</li>
+</ul>
+<p><strong>Syntax:</strong> <code>opposed_pair variable_name Label_One Label_Two</code></p>
+<pre><code class="language-choicescript">*stat_chart
+    opposed_pair stoic Stoic Emotional
+    opposed_pair light_side Light Dark
+</code></pre>
+<ul>
+<li><em>Note on Variable Names:</em> Use the variable that represents the left side (or the "high" side) of the bar.</li>
+</ul>
+<h3 id="conditional-stats-hiding-spoilers">Conditional Stats (Hiding Spoilers)</h3>
+<p>You often don't want players to see a stat until they have discovered it (e.g., don't show a "Magic" bar until the player finds the wizard).</p>
+<p>Because <code>choicescript_stats.txt</code> runs top-to-bottom every time it is opened, you can use standard <code>*if</code> logic to hide charts.</p>
+<pre><code class="language-choicescript">*stat_chart
+    text name
+    percent health
+
+*if has_met_wizard
+    *stat_chart
+        percent magic
+
+*if knows_about_secret_society
+    *stat_chart
+        opposed_pair loyalty Empire Rebellion
+</code></pre>
+<h3 id="formatting-the-stats-screen">Formatting the Stats Screen</h3>
+<p>You are not limited to just charts. You can add standard text, titles, and line breaks to organize the page.</p>
+<pre><code class="language-choicescript">[b]Character Details[/b]
+*line_break
+*stat_chart
+    text name
+    text class
+
+[b]Skills[/b]
+*line_break
+*stat_chart
+    percent archery
+    percent swordsmanship
+</code></pre>
+<h3 id="common-pitfalls">Common Pitfalls</h3>
+<ol>
+<li><strong>Do not put story logic here:</strong> Do not put <code>*set</code> commands or <code>*choice</code> commands in the stats file. It is for <strong>display only</strong>.</li>
+<li><strong>Resetting:</strong> If you define a <code>*temp</code> variable in the stats file, it will reset every time the player closes the stats screen. Use <code>startup.txt</code> global variables for anything you want to persist.</li>
+<li><strong>Indentation:</strong> Ensure your <code>text</code>, <code>percent</code>, and <code>opposed_pair</code> commands are indented under <code>*stat_chart</code>.</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+    
+  </body>
+</html>

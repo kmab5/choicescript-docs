@@ -1,0 +1,959 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../mechanics/">
+      
+      
+        <link rel="next" href="../deployment/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Publishing - ChoiceScript Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#part-6-polishing-and-finalizing" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="ChoiceScript Docs" class="md-header__button md-logo" aria-label="ChoiceScript Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ChoiceScript Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Publishing
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="ChoiceScript Docs" class="md-nav__button md-logo" aria-label="ChoiceScript Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ChoiceScript Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stats/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stats
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mechanics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Publishing
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Publishing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#14-achievements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Achievements
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14. Achievements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#defining-achievements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Defining Achievements
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#granting-achievements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Granting Achievements
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-testing-and-debugging-crucial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. Testing and Debugging (Crucial)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="15. Testing and Debugging (Crucial)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-quicktest-quicktesthtml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Quicktest (quicktest.html)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-randomtest-randomtesthtml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Randomtest (randomtest.html)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-bug-command" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The *bug Command
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-best-practices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. Best Practices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="16. Best Practices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-commenting-your-code-comment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Commenting Your Code (*comment)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-managing-the-wall-of-text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Managing the "Wall of Text"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-avoiding-spaghetti-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Avoiding "Spaghetti Code"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-the-checkpoint-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. The Checkpoint System
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#14-achievements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Achievements
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14. Achievements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#defining-achievements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Defining Achievements
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#granting-achievements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Granting Achievements
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-testing-and-debugging-crucial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. Testing and Debugging (Crucial)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="15. Testing and Debugging (Crucial)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-quicktest-quicktesthtml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Quicktest (quicktest.html)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-randomtest-randomtesthtml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Randomtest (randomtest.html)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-bug-command" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The *bug Command
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-best-practices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. Best Practices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="16. Best Practices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-commenting-your-code-comment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Commenting Your Code (*comment)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-managing-the-wall-of-text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Managing the "Wall of Text"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-avoiding-spaghetti-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Avoiding "Spaghetti Code"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-the-checkpoint-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. The Checkpoint System
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="part-6-polishing-and-finalizing">Part 6: Polishing and Finalizing</h1>
+<p>Writing the story is only half the battle. To turn a manuscript into a functional piece of software, you must implement meta-features (like achievements) and rigorously test for bugs.</p>
+<h2 id="14-achievements">14. Achievements</h2>
+<p>Achievements are a staple of modern gaming. In ChoiceScript, they serve as rewards for finding secret paths or accomplishing difficult tasks.</p>
+<h3 id="defining-achievements">Defining Achievements</h3>
+<p>Achievements must be defined at the bottom of your <code>startup.txt</code> file. You cannot define them in scene files.</p>
+<p><strong>Syntax:</strong>
+<code>*achievement [codename] [visible] [points] [Title]</code>
+<code>[Description]</code></p>
+<ul>
+<li><strong>Codename:</strong> A unique internal ID (no spaces, e.g., <code>killed_dragon</code>).</li>
+<li><strong>Visible:</strong> <code>visible</code> (player can see it before unlocking) or <code>hidden</code> (shows as "Hidden Achievement" until unlocked).</li>
+<li><strong>Points:</strong> usually 10, but can be any number.</li>
+<li><strong>Title:</strong> The name the player sees.</li>
+<li><strong>Description:</strong> The text explaining how they got it (indented on the next line).</li>
+</ul>
+<p><strong>Example in <code>startup.txt</code>:</strong></p>
+<pre><code class="language-choicescript">... (End of scene_list) ...
+
+*achievement escaped_dungeon visible 10 Free at Last
+    You successfully escaped the dungeon without being seen.
+
+*achievement found_secret hidden 10 Master Detective
+    You found the hidden trapdoor in the library.
+</code></pre>
+<h3 id="granting-achievements">Granting Achievements</h3>
+<p>To give the player the achievement during the game, use the <code>*achieve</code> command followed by the codename.</p>
+<p><strong>Example in <code>chapter_one.txt</code>:</strong></p>
+<pre><code class="language-choicescript">You slide through the window and land on the grass outside. You made it!
+*achieve escaped_dungeon
+</code></pre>
+<p>*Note: If a player plays the game again, the <code>*achieve</code> command will simply be ignored if they already have the achievement.*</p>
+<hr />
+<h2 id="15-testing-and-debugging-crucial">15. Testing and Debugging (Crucial)</h2>
+<p>ChoiceScript provides two powerful automated tools to help you find bugs. You should run these frequently, not just at the end of development.</p>
+<h3 id="1-quicktest-quicktesthtml">1. Quicktest (<code>quicktest.html</code>)</h3>
+<p><strong>What it does:</strong> It scans every line of code in your game to check for syntax errors. It ensures that variables are created before being used and that indentation is correct.
+<strong>Speed:</strong> Very Fast (Seconds).
+<strong>How to use:</strong></p>
+<ul>
+<li><strong>CSIDE:</strong> Click the "Quicktest" button in the toolbar.</li>
+<li><strong>Manual:</strong> Open <code>quicktest.html</code> in Firefox (Chrome may require special settings due to security restrictions).</li>
+</ul>
+<p><strong>Common Errors caught by Quicktest:</strong></p>
+<ul>
+<li><code>Non-existent variable 'strengthh'</code> (Typo).</li>
+<li><code>Falling out of a *choice</code> (Forgetting a <code>*goto</code> or <code>*finish</code>).</li>
+<li><code>Invalid indent</code> (Mixing spaces and tabs).</li>
+</ul>
+<h3 id="2-randomtest-randomtesthtml">2. Randomtest (<code>randomtest.html</code>)</h3>
+<p><strong>What it does:</strong> It simulates a "monkey at a typewriter." It plays your game thousands of times, picking random choices at every interval.
+<strong>Speed:</strong> Slow (Minutes to Hours).
+<strong>Why use it?</strong> It finds logic errors that Quicktest misses. For example, if a player enters a loop and can never escape, or if a variable drops below 0 causing a crash in FairMath.</p>
+<p><strong>How to use:</strong></p>
+<ul>
+<li><strong>CSIDE:</strong> Click the "Randomtest" button. You can choose how many "seeds" (iterations) to run. Start with 10 or 100.</li>
+<li><strong>Manual:</strong> Open <code>randomtest.html</code>.</li>
+</ul>
+<h3 id="the-bug-command">The <code>*bug</code> Command</h3>
+<p>Sometimes, you want to ensure the game <em>never</em> reaches a certain point. Use the <code>*bug</code> command to intentionally crash the game with a message if the player reaches a line of code that should be impossible.</p>
+<pre><code class="language-choicescript">*if (gender = &quot;male&quot;)
+    &quot;Hello sir.&quot;
+*elseif (gender = &quot;female&quot;)
+    &quot;Hello ma'am.&quot;
+*else
+    *bug logic error: gender variable is corrupted or non-binary not handled here.
+</code></pre>
+<p><em>If the game hits this line during Randomtest, it will stop and show you the error message.</em></p>
+<hr />
+<h2 id="16-best-practices">16. Best Practices</h2>
+<p>Writing interactive fiction requires a balance between good prose and clean code.</p>
+<h3 id="1-commenting-your-code-comment">1. Commenting Your Code (<code>*comment</code>)</h3>
+<p>Code that makes sense today might be confusing in six months. Use comments to leave notes for yourself. These lines are ignored by the game engine.</p>
+<pre><code class="language-choicescript">*comment This section checks if the player romanced the Prince.
+*if (romance_prince)
+    ...
+</code></pre>
+<h3 id="2-managing-the-wall-of-text">2. Managing the "Wall of Text"</h3>
+<p>Reading on a screen (especially a phone) is different from reading a book.</p>
+<ul>
+<li><strong>Break it up:</strong> Avoid paragraphs longer than 4-5 sentences.</li>
+<li><strong>Use <code>*page_break</code>:</strong> Don't make the player scroll endlessly. A good rule of thumb is 1-3 paragraphs per screen.</li>
+<li><strong>Formatting:</strong> Use <code>[i]</code>italics<code>[/i]</code> for emphasis, but don't overuse bold or caps.</li>
+</ul>
+<h3 id="3-avoiding-spaghetti-code">3. Avoiding "Spaghetti Code"</h3>
+<p>"Spaghetti Code" is messy, tangled logic that is hard to read.</p>
+<ul>
+<li><strong>Use Subroutines:</strong> If you write the same snippet of code (like a combat calculation) more than twice, turn it into a <code>*gosub</code>.</li>
+<li><strong>Booleans vs. Strings:</strong> Instead of creating <code>met_bob</code>, <code>met_alice</code>, <code>met_charlie</code>, consider a numeric variable or string if they are mutually exclusive.</li>
+<li><strong>Indentation Hygiene:</strong> Keep your indentation consistent. If you find yourself indented 10 levels deep (tabs moving way to the right), consider rewriting that section using <code>*goto</code> to jump to a new label to reset the indentation level.</li>
+</ul>
+<h3 id="4-the-checkpoint-system">4. The Checkpoint System</h3>
+<p>ChoiceScript does not have a built-in "Save/Load" system for players (except in published versions on Steam/App Stores, which save progress automatically).</p>
+<ul>
+<li><strong>Author Tip:</strong> During testing, create a "Debug Menu" at the start of the game that lets you jump to Chapter 3 or Chapter 5 instantly, so you don't have to play Chapter 1 every time you want to test the ending.</li>
+</ul>
+<pre><code class="language-choicescript">*label startup
+*choice
+    #Play the game normally.
+        *goto prologue
+    #Skip to Chapter 3 (Debug).
+        *set strength 50
+        *set gold 100
+        *goto_scene chapter_three
+</code></pre>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+    
+  </body>
+</html>

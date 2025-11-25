@@ -1,0 +1,838 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../publishing/">
+      
+      
+        <link rel="next" href="../reference/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Deployment - ChoiceScript Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#part-8-deployment-and-hosting" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="ChoiceScript Docs" class="md-header__button md-logo" aria-label="ChoiceScript Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ChoiceScript Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Deployment
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="ChoiceScript Docs" class="md-nav__button md-logo" aria-label="ChoiceScript Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ChoiceScript Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stats/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stats
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mechanics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../publishing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Publishing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-preparation-compiling-your-game" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Preparation: Compiling Your Game
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Preparation: Compiling Your Game">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#method-a-using-cside-easiest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Method A: Using CSIDE (Easiest)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#method-b-using-the-standard-download" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Method B: Using the Standard Download
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-option-a-hosting-on-itchio-recommended" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Option A: Hosting on Itch.io (Recommended)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-option-b-hosting-on-dashingdon-community-favorite" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Option B: Hosting on Dashingdon (Community Favorite)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-option-c-github-pages-free-professional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Option C: GitHub Pages (Free &amp; Professional)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-option-d-your-own-website-wordpresssquarespace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Option D: Your Own Website (WordPress/Squarespace)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary-checklist-before-deploying" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary Checklist Before Deploying
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-preparation-compiling-your-game" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Preparation: Compiling Your Game
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Preparation: Compiling Your Game">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#method-a-using-cside-easiest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Method A: Using CSIDE (Easiest)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#method-b-using-the-standard-download" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Method B: Using the Standard Download
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-option-a-hosting-on-itchio-recommended" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Option A: Hosting on Itch.io (Recommended)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-option-b-hosting-on-dashingdon-community-favorite" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Option B: Hosting on Dashingdon (Community Favorite)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-option-c-github-pages-free-professional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Option C: GitHub Pages (Free &amp; Professional)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-option-d-your-own-website-wordpresssquarespace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Option D: Your Own Website (WordPress/Squarespace)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary-checklist-before-deploying" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary Checklist Before Deploying
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="part-8-deployment-and-hosting">Part 8: Deployment and Hosting</h1>
+<h2 id="1-preparation-compiling-your-game">1. Preparation: Compiling Your Game</h2>
+<p>Before you can upload your game to a general website, you need to turn your text files and the ChoiceScript engine into a single, playable file.</p>
+<h3 id="method-a-using-cside-easiest">Method A: Using CSIDE (Easiest)</h3>
+<p>If you are using the ChoiceScript IDE:</p>
+<ol>
+<li>Open your project.</li>
+<li>Click the <strong>Export</strong> button (usually an arrow icon or under the "File" menu).</li>
+<li>Select <strong>"Compile to HTML"</strong>.</li>
+<li>Save the resulting file as <code>index.html</code>.</li>
+</ol>
+<h3 id="method-b-using-the-standard-download">Method B: Using the Standard Download</h3>
+<p>If you are using the manual method (Notepad++/VS Code):</p>
+<ol>
+<li>Locate the file <code>compile.html</code> in your main ChoiceScript folder.</li>
+<li>Open it in your web browser.</li>
+<li>Click <strong>"Browse"</strong> and locate your <code>startup.txt</code>.</li>
+<li>The tool will automatically find all other scenes listed in your <code>*scene_list</code>.</li>
+<li>Click <strong>"Compile"</strong>.</li>
+<li>It will generate a file. Save this as <code>index.html</code>.</li>
+</ol>
+<hr />
+<h2 id="2-option-a-hosting-on-itchio-recommended">2. Option A: Hosting on Itch.io (Recommended)</h2>
+<p><a href="https://itch.io">Itch.io</a> is the standard platform for indie text games. It is free and handles the technical side perfectly.</p>
+<ol>
+<li><strong>Create an Account:</strong> Go to Itch.io and sign up.</li>
+<li><strong>Create a Project:</strong> Click "Upload New Project."</li>
+<li><strong>Title:</strong> Enter your game name.</li>
+<li><strong>Kind of Project:</strong> Select <strong>HTML</strong> (You have a ZIP or HTML file to be played in the browser).</li>
+<li><strong>Upload:</strong><ul>
+<li>Take your compiled <code>index.html</code> file.</li>
+<li>Right-click it and <strong>Compress/Zip</strong> it so it is inside a <code>.zip</code> file (e.g., <code>game.zip</code>).</li>
+<li>Upload that zip file to Itch.io.</li>
+</ul>
+</li>
+<li><strong>Embed Options:</strong><ul>
+<li>Check <strong>"This file will be played in the browser"</strong>.</li>
+<li><strong>Viewport Dimensions:</strong> Standard ChoiceScript size is usually around <strong>800 x 600</strong>, or check "Mobile Friendly."</li>
+</ul>
+</li>
+<li><strong>Save and View:</strong> Click "Save &amp; View Page." You can now send the link to anyone.</li>
+</ol>
+<hr />
+<h2 id="3-option-b-hosting-on-dashingdon-community-favorite">3. Option B: Hosting on Dashingdon (Community Favorite)</h2>
+<p><a href="https://dashingdon.com">Dashingdon</a> is a free hosting site built <em>specifically</em> for ChoiceScript. It is widely used for beta testing and Works-In-Progress (WIPs).</p>
+<p><em>Note: You do <strong>not</strong> compile your game for Dashingdon. You upload the text files.</em></p>
+<ol>
+<li><strong>Create an Account:</strong> Sign up at Dashingdon.</li>
+<li><strong>Create Game:</strong> Click "New Game."</li>
+<li><strong>Upload Files:</strong><ul>
+<li>Upload your <code>startup.txt</code>.</li>
+<li>Upload your <code>choicescript_stats.txt</code>.</li>
+<li>Upload all your scene files (<code>chapter_one.txt</code>, etc.).</li>
+<li><em>Do not upload the <code>web</code> folder or index.html; Dashingdon provides the engine.</em></li>
+</ul>
+</li>
+<li><strong>Play:</strong> Dashingdon generates a link immediately. This is the fastest way to share a game for testing.</li>
+</ol>
+<hr />
+<h2 id="4-option-c-github-pages-free-professional">4. Option C: GitHub Pages (Free &amp; Professional)</h2>
+<p>If you are tech-savvy and want a professional link (e.g., <code>yourname.github.io/game</code>), use GitHub.</p>
+<ol>
+<li><strong>Create a Repository:</strong> Name it something like <code>my-text-adventure</code>.</li>
+<li><strong>Upload:</strong> Upload your compiled <code>index.html</code> file to the repository.</li>
+<li><strong>Settings:</strong><ul>
+<li>Go to the repository <strong>Settings</strong>.</li>
+<li>Scroll down to <strong>Pages</strong> (on the left sidebar).</li>
+<li>Under <strong>Source</strong>, select <code>main</code> (or <code>master</code>) branch.</li>
+</ul>
+</li>
+<li><strong>Wait:</strong> In about 2 minutes, GitHub will give you a live link to your game.</li>
+</ol>
+<hr />
+<h2 id="5-option-d-your-own-website-wordpresssquarespace">5. Option D: Your Own Website (WordPress/Squarespace)</h2>
+<p>If you have a personal blog, you cannot simply upload the HTML file to your media library, as most CMS platforms (like WordPress) will try to download the file rather than play it.</p>
+<p><strong>The Solution: The iFrame</strong></p>
+<ol>
+<li>Upload your compiled <code>index.html</code> to a file host (like GitHub Pages or Itch.io) first.</li>
+<li>On your personal website, create a code block and paste this:
+    <code>html
+    &lt;iframe
+        src="LINK_TO_YOUR_GAME_ON_ITCH_OR_GITHUB"
+        width="800"
+        height="600"
+        frameborder="0"&gt;&lt;/iframe&gt;</code></li>
+<li>This embeds the game window directly onto your blog post.</li>
+</ol>
+<hr />
+<h2 id="summary-checklist-before-deploying">Summary Checklist Before Deploying</h2>
+<p>Before you upload, do one final "Pre-Flight Check":</p>
+<ul>
+<li>[ ] <strong>Did you run Quicktest?</strong> Ensure there are no game-breaking bugs.</li>
+<li>[ ] <strong>Are all images included?</strong> If you use <code>*image</code>, the image files must be zipped up <em>with</em> the HTML file (for Itch.io) or hosted online (for Dashingdon).</li>
+<li>[ ] <strong>Is the title correct?</strong> Check the <code>*title</code> command in <code>startup.txt</code>.</li>
+<li>[ ] <strong>Did you remove debug commands?</strong> Make sure you didn't leave a <code>*set strength 1000</code> or a debug skip menu active in the game code.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+    
+  </body>
+</html>

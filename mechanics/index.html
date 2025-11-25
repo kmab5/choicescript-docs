@@ -1,0 +1,1098 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../stats/">
+      
+      
+        <link rel="next" href="../publishing/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Advanced - ChoiceScript Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#part-5-advanced-mechanics" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="ChoiceScript Docs" class="md-header__button md-logo" aria-label="ChoiceScript Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ChoiceScript Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Advanced
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="ChoiceScript Docs" class="md-nav__button md-logo" aria-label="ChoiceScript Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ChoiceScript Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stats/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stats
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#10-math-and-numbers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Math and Numbers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Math and Numbers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#basic-arithmetic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Basic Arithmetic
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fairmath-and-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FairMath (%+ and %-)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#randomization-rand" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Randomization (*rand)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-subroutines-and-scene-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Subroutines and Scene Management
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Subroutines and Scene Management">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#local-subroutines-gosub-and-return" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local Subroutines (*gosub and *return)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#global-subroutines-gosub_scene" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Global Subroutines (*gosub_scene)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moving-between-scenes-goto_scene" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Moving Between Scenes (*goto_scene)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#parameters-arguments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parameters (Arguments)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-string-manipulation-and-arrays" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. String Manipulation and Arrays
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. String Manipulation and Arrays">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#concatenation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Concatenation (&amp;)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#simulated-arrays-the-bracket-syntax" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Simulated Arrays (The Bracket Syntax)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#player-input" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Player Input
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-images-and-sound" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Images and Sound
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="13. Images and Sound">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#images-image" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Images (*image)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sound-sound" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sound (*sound)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../publishing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Publishing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#10-math-and-numbers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Math and Numbers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Math and Numbers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#basic-arithmetic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Basic Arithmetic
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fairmath-and-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FairMath (%+ and %-)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#randomization-rand" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Randomization (*rand)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-subroutines-and-scene-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Subroutines and Scene Management
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Subroutines and Scene Management">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#local-subroutines-gosub-and-return" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local Subroutines (*gosub and *return)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#global-subroutines-gosub_scene" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Global Subroutines (*gosub_scene)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moving-between-scenes-goto_scene" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Moving Between Scenes (*goto_scene)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#parameters-arguments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parameters (Arguments)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-string-manipulation-and-arrays" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. String Manipulation and Arrays
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. String Manipulation and Arrays">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#concatenation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Concatenation (&amp;)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#simulated-arrays-the-bracket-syntax" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Simulated Arrays (The Bracket Syntax)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#player-input" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Player Input
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-images-and-sound" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Images and Sound
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="13. Images and Sound">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#images-image" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Images (*image)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sound-sound" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sound (*sound)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="part-5-advanced-mechanics">Part 5: Advanced Mechanics</h1>
+<p>Once you have mastered branching text, you can start building actual game systems. This requires math, data structures, and the ability to reuse code.</p>
+<h2 id="10-math-and-numbers">10. Math and Numbers</h2>
+<p>ChoiceScript handles basic arithmetic like most calculators, but it also includes a unique system called "FairMath" designed specifically for percentage-based RPG stats.</p>
+<h3 id="basic-arithmetic">Basic Arithmetic</h3>
+<p>You can perform standard math operations inside <code>*set</code> or <code>*if</code> commands.</p>
+<ul>
+<li><code>+</code> (Add)</li>
+<li><code>-</code> (Subtract)</li>
+<li><code>*</code> (Multiply)</li>
+<li><code>/</code> (Divide)</li>
+<li><code>modulo</code> (Remainder division)</li>
+</ul>
+<p><strong>Syntax:</strong> <code>*set variable [operator] number</code></p>
+<pre><code class="language-choicescript">*set gold + 10
+*set gold - 5
+*set damage (strength * 2)
+*set arrows / 2
+</code></pre>
+<p><em>Note: ChoiceScript does not support decimals (floats). Numbers are rounded down to the nearest integer.</em></p>
+<h3 id="fairmath-and-">FairMath (<code>%+</code> and <code>%-</code>)</h3>
+<p>This is a feature unique to ChoiceScript. It is used to keep stats between 0 and 100 without ever crossing those boundaries. It also applies "diminishing returns."</p>
+<ul>
+<li><strong><code>%+</code> (Fair Add):</strong> The higher the stat, the harder it is to raise it.<ul>
+<li>If you have 10% Strength and add <code>%+ 20</code>, you gain a lot.</li>
+<li>If you have 90% Strength and add <code>%+ 20</code>, you gain very little.</li>
+</ul>
+</li>
+<li><strong><code>%-</code> (Fair Subtract):</strong> The lower the stat, the harder it is to lower it further.</li>
+</ul>
+<p><strong>Why use it?</strong> It prevents a stat from ever going above 100 or below 0, which breaks game balance.</p>
+<pre><code class="language-choicescript">*set strength %+ 20
+*set strength %- 10
+</code></pre>
+<h3 id="randomization-rand">Randomization (<code>*rand</code>)</h3>
+<p>To generate a random number (for dice rolls or damage variance), use the <code>*rand</code> command.</p>
+<p><strong>Syntax:</strong> <code>*rand variable_name min_number max_number</code></p>
+<pre><code class="language-choicescript">*temp die_roll
+*rand die_roll 1 6
+
+You rolled a ${die_roll}.
+*if die_roll = 6
+    Critical Hit!
+</code></pre>
+<hr />
+<h2 id="11-subroutines-and-scene-management">11. Subroutines and Scene Management</h2>
+<p>As your game grows, you will find yourself typing the same code over and over (e.g., a combat calculation or a "Check Inventory" script). Subroutines allow you to write code once and run it from anywhere.</p>
+<h3 id="local-subroutines-gosub-and-return">Local Subroutines (<code>*gosub</code> and <code>*return</code>)</h3>
+<p>This jumps to a specific label, runs the code, and then <strong>returns</strong> to exactly where it left off.</p>
+<pre><code class="language-choicescript">You encounter a goblin.
+*gosub calculate_damage
+You hit the goblin for ${damage} damage.
+*finish
+
+*label calculate_damage
+*if sword_equipped
+    *set damage 10
+*else
+    *set damage 2
+*return
+</code></pre>
+<h3 id="global-subroutines-gosub_scene">Global Subroutines (<code>*gosub_scene</code>)</h3>
+<p>This works like <code>*gosub</code>, but it can pull code from a completely different file. This is perfect for complex systems stored in a dedicated file (e.g., <code>mechanics.txt</code>).</p>
+<p><strong>Syntax:</strong> <code>*gosub_scene [filename] [label]</code></p>
+<pre><code class="language-choicescript">*gosub_scene combat_system attack_check
+</code></pre>
+<h3 id="moving-between-scenes-goto_scene">Moving Between Scenes (<code>*goto_scene</code>)</h3>
+<p>Unlike <code>*finish</code> (which goes to the <em>next</em> scene in your list), <code>*goto_scene</code> jumps to a specific file immediately. This is one-way; it does not return.</p>
+<p><strong>Syntax:</strong> <code>*goto_scene [filename] [optional_label]</code></p>
+<pre><code class="language-choicescript">*goto_scene chapter_two
+*goto_scene chapter_three dungeon_entrance
+</code></pre>
+<h3 id="parameters-arguments">Parameters (Arguments)</h3>
+<p>You can pass data into a subroutine.</p>
+<ol>
+<li>Use <code>*params</code> at the start of your subroutine label.</li>
+<li>Pass arguments when calling the <code>*gosub</code>.</li>
+</ol>
+<pre><code class="language-choicescript">*gosub heal_player 50
+
+...
+
+*label heal_player
+*params amount
+*set health + amount
+You were healed for ${amount} points.
+*return
+</code></pre>
+<hr />
+<h2 id="12-string-manipulation-and-arrays">12. String Manipulation and Arrays</h2>
+<p>ChoiceScript is a text engine, so manipulating text is a core strength.</p>
+<h3 id="concatenation">Concatenation (<code>&amp;</code>)</h3>
+<p>You can join two pieces of text (strings) together using the ampersand <code>&amp;</code>.</p>
+<pre><code class="language-choicescript">*create first_name &quot;John&quot;
+*create last_name &quot;Doe&quot;
+*create full_name &quot;&quot;
+
+*set full_name first_name &amp; (&quot; &quot; &amp; last_name)
+</code></pre>
+<p><em>Output of <code>${full_name}</code>: "John Doe"</em></p>
+<h3 id="simulated-arrays-the-bracket-syntax">Simulated Arrays (The Bracket Syntax)</h3>
+<p>ChoiceScript does not have "true" arrays (lists) like JavaScript or Python. Instead, it simulates them using variable names ending in numbers and bracket notation.</p>
+<p>To create a list of items, you manually create variables: <code>item_1</code>, <code>item_2</code>, <code>item_3</code>.</p>
+<p>You can then access them using a counter variable inside brackets <code>[]</code>.</p>
+<pre><code class="language-choicescript">*create item_1 &quot;Potion&quot;
+*create item_2 &quot;Sword&quot;
+*create item_3 &quot;Shield&quot;
+*create current_slot 2
+
+You pull out your ${item[current_slot]}.
+</code></pre>
+<p><em>Output: You pull out your Sword.</em>
+<em>(Because <code>current_slot</code> is 2, the game looks for <code>item_2</code>.)</em></p>
+<h3 id="player-input">Player Input</h3>
+<p>To let the player type their own name or enter a number.</p>
+<ul>
+<li><strong><code>*input_text</code></strong>: Opens a text box.</li>
+<li><strong><code>*input_number</code></strong>: Opens a number-only box.</li>
+</ul>
+<pre><code class="language-choicescript">&quot;What is your name?&quot; asks the guard.
+*input_text name
+
+&quot;How much gold do you wager?&quot;
+*input_number bet_amount 1 gold
+</code></pre>
+<p><em>Note: The arguments for input_number are <code>variable</code>, <code>min</code>, <code>max</code>.</em></p>
+<hr />
+<h2 id="13-images-and-sound">13. Images and Sound</h2>
+<p>While ChoiceScript is text-based, you can enhance the atmosphere with media.</p>
+<h3 id="images-image">Images (<code>*image</code>)</h3>
+<p>You can display images inline with the text.</p>
+<ul>
+<li><strong>Location:</strong> Images must be in your <code>mygame</code> folder (usually alongside <code>index.html</code> or in a specific <code>images</code> folder, depending on your build setup).</li>
+<li><strong>Syntax:</strong> <code>*image [filename] [alignment]</code></li>
+</ul>
+<pre><code class="language-choicescript">You arrive at the castle.
+*image castle.jpg center
+</code></pre>
+<p><em>Alignment options: <code>left</code>, <code>right</code>, <code>center</code>, <code>none</code>.</em></p>
+<h3 id="sound-sound">Sound (<code>*sound</code>)</h3>
+<p>You can play background music or sound effects.
+<strong>Warning:</strong> Modern browsers often block audio from auto-playing. Do not rely on sound for critical game cues.</p>
+<pre><code class="language-choicescript">*sound explosion.mp3
+</code></pre>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+    
+  </body>
+</html>

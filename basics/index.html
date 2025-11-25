@@ -1,0 +1,1049 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="..">
+      
+      
+        <link rel="next" href="../logic/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Basics - ChoiceScript Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#part-2-the-basics" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="ChoiceScript Docs" class="md-header__button md-logo" aria-label="ChoiceScript Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ChoiceScript Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Basics
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="ChoiceScript Docs" class="md-nav__button md-logo" aria-label="ChoiceScript Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ChoiceScript Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#4-writing-text-and-formatting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Writing Text and Formatting
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Writing Text and Formatting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#paragraphs-and-spacing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paragraphs and Spacing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#text-styles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Text Styles
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-page-break-page_break" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Page Break (*page_break)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-variables-remembering-player-choices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Variables: Remembering Player Choices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Variables: Remembering Player Choices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#creating-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating Variables
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#data-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Types
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#changing-values-set" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changing Values (*set)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#displaying-variables-in-text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Displaying Variables in Text
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-making-choices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Making Choices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Making Choices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-rules-of-indentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Rules of Indentation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-basic-choice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Basic *choice
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#labels-and-gotos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Labels and Gotos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-fake_choice-the-writers-best-friend" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The *fake_choice (The Writer's Best Friend)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#finishing-a-scene" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Finishing a Scene
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stats/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stats
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mechanics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../publishing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Publishing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#4-writing-text-and-formatting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Writing Text and Formatting
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Writing Text and Formatting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#paragraphs-and-spacing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paragraphs and Spacing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#text-styles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Text Styles
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-page-break-page_break" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Page Break (*page_break)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-variables-remembering-player-choices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Variables: Remembering Player Choices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Variables: Remembering Player Choices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#creating-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating Variables
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#data-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Types
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#changing-values-set" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changing Values (*set)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#displaying-variables-in-text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Displaying Variables in Text
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-making-choices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Making Choices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Making Choices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-rules-of-indentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Rules of Indentation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-basic-choice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Basic *choice
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#labels-and-gotos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Labels and Gotos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-fake_choice-the-writers-best-friend" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The *fake_choice (The Writer's Best Friend)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#finishing-a-scene" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Finishing a Scene
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="part-2-the-basics">Part 2: The Basics</h1>
+<p>Once your environment is set up, it’s time to start writing. ChoiceScript is designed to look like a standard manuscript with a few special commands sprinkled in.</p>
+<h2 id="4-writing-text-and-formatting">4. Writing Text and Formatting</h2>
+<p>The majority of your game files will just be text. ChoiceScript handles text formatting very simply.</p>
+<h3 id="paragraphs-and-spacing">Paragraphs and Spacing</h3>
+<p>You do not need special code for paragraphs. Just press <strong>Enter</strong> twice to leave a blank line. The game engine interprets a blank line as a new paragraph.</p>
+<ul>
+<li><strong>Single Line Break:</strong> ChoiceScript ignores single line breaks in the code (it treats them as a space). To force a line break without a new paragraph, use the <code>*line_break</code> command, though this is rarely needed in fiction writing.</li>
+</ul>
+<h3 id="text-styles">Text Styles</h3>
+<p>ChoiceScript uses square brackets for formatting, not HTML.</p>
+<ul>
+<li><strong>Italics:</strong> Wrap text in <code>[i]</code> and <code>[/i]</code>.<ul>
+<li><em>Code:</em> <code>I [i]really[/i] mean it.</code> -&gt; <em>Output:</em> I <em>really</em> mean it.</li>
+</ul>
+</li>
+<li><strong>Bold:</strong> Wrap text in <code>[b]</code> and <code>[/b]</code>.<ul>
+<li><em>Code:</em> <code>[b]Warning:[/b] Do not enter.</code> -&gt; <em>Output:</em> <strong>Warning:</strong> Do not enter.</li>
+</ul>
+</li>
+</ul>
+<h3 id="the-page-break-page_break">The Page Break (<code>*page_break</code>)</h3>
+<p>This is one of the most common commands. It creates a "Next" button at the bottom of the screen. When the player clicks it, the screen clears, and the next chunk of text loads. You can custom text for the button, too.</p>
+<pre><code class="language-choicescript">The door creaks open, revealing a dark hallway.
+
+*page_break
+You step inside.
+
+*page_break Run Away!
+You turn and sprint back to the safety of the forest.
+</code></pre>
+<hr />
+<h2 id="5-variables-remembering-player-choices">5. Variables: Remembering Player Choices</h2>
+<p>Variables are the memory of your game. If a player finds a key, chooses a name, or loses health, a variable stores that information.</p>
+<h3 id="creating-variables">Creating Variables</h3>
+<p>You must "create" a variable before you can use it.</p>
+<ul>
+<li><strong>Global Variables:</strong> Created using <code>*create</code>. These <strong>must</strong> be placed in <code>startup.txt</code>. They exist for the entire game (e.g., Health, Gold, Name).</li>
+<li><strong>Temporary Variables:</strong> Created using <code>*temp</code>. These can be placed in any scene file. They disappear once you leave that file (e.g., <code>has_spoken_to_guard</code>).</li>
+</ul>
+<p><strong>Syntax:</strong> <code>*create [variable_name] [starting_value]</code></p>
+<pre><code class="language-choicescript">*create gold 50
+*create player_name &quot;Unknown&quot;
+*create is_poisoned false
+</code></pre>
+<h3 id="data-types">Data Types</h3>
+<p>There are three main types of data you will store:</p>
+<ol>
+<li><strong>Numbers (Integers):</strong> Used for stats (<code>strength</code>, <code>money</code>, <code>ammo</code>).</li>
+<li><strong>Strings (Text):</strong> Used for names or descriptions. Must be wrapped in quotation marks (<code>"Bob"</code>, <code>"sword"</code>).</li>
+<li><strong>Booleans (True/False):</strong> Used as "flags" to check if something happened (<code>met_king</code>, <code>door_unlocked</code>).</li>
+</ol>
+<h3 id="changing-values-set">Changing Values (<code>*set</code>)</h3>
+<p>To change a variable during the story, use the <code>*set</code> command.</p>
+<pre><code class="language-choicescript">You pick up the coin purse.
+*set gold 60
+*set gold +10      (Alternative: adds 10 to current value)
+
+&quot;My name is Arthur,&quot; you say.
+*set player_name &quot;Arthur&quot;
+
+You drink the vial. You don't feel so good...
+*set is_poisoned true
+</code></pre>
+<h3 id="displaying-variables-in-text">Displaying Variables in Text</h3>
+<p>To show a variable to the player (like saying their name), use the dollar sign and curly braces: <code>${variable_name}</code>.</p>
+<ul>
+<li><strong>Standard:</strong> <code>${player_name}</code> outputs "arthur".</li>
+<li><strong>Capitalize First Letter:</strong> <code>$!{player_name}</code> outputs "Arthur".</li>
+<li><strong>Capitalize All:</strong> <code>$!!{player_name}</code> outputs "ARTHUR".</li>
+</ul>
+<hr />
+<h2 id="6-making-choices">6. Making Choices</h2>
+<p>This is the core feature of ChoiceScript. The <code>*choice</code> command stops the story and presents the player with a list of buttons.</p>
+<h3 id="the-rules-of-indentation">The Rules of Indentation</h3>
+<p>ChoiceScript relies on <strong>indentation</strong>. If your spacing is wrong, the game will crash.</p>
+<ul>
+<li>Standard indentation is <strong>2 spaces</strong> or <strong>1 tab</strong>.</li>
+<li>Whatever you choose, <strong>be consistent</strong>. Do not mix tabs and spaces.</li>
+</ul>
+<h3 id="the-basic-choice">The Basic <code>*choice</code></h3>
+<p>A standard choice requires three things:</p>
+<ol>
+<li>The <code>*choice</code> command.</li>
+<li>The options (preceded by <code>#</code>).</li>
+<li>A destination (<code>*goto</code>) for every option.</li>
+</ol>
+<pre><code class="language-choicescript">The guard blocks your path. &quot;Halt! Who goes there?&quot;
+
+*choice
+    #Attack the guard.
+        You draw your sword and lunge!
+        *goto combat_scene
+    #Try to bribe him (10 Gold).
+        You hold out a coin. He looks interested.
+        *set gold -10
+        *goto enter_city
+    #Run away.
+        *finish
+</code></pre>
+<h3 id="labels-and-gotos">Labels and Gotos</h3>
+<p>The <code>*goto</code> command tells the game to jump to a specific "bookmark" in the file, called a <code>*label</code>.</p>
+<pre><code class="language-choicescript">*label combat_scene
+The guard parries your blow! The fight is on.
+(Story continues...)
+</code></pre>
+<h3 id="the-fake_choice-the-writers-best-friend">The <code>*fake_choice</code> (The Writer's Best Friend)</h3>
+<p>Standard <code>*choice</code> requires you to <code>*goto</code> somewhere else. But what if you just want a quick conversation loop that merges back to the main story immediately?</p>
+<p>Use <code>*fake_choice</code>. It allows the code to "fall through" to the next line without needing a <code>*goto</code>.</p>
+<pre><code class="language-choicescript">&quot;What would you like to eat?&quot; the innkeeper asks.
+
+*fake_choice
+    #Roast chicken.
+        &quot;Excellent choice,&quot; he says.
+        *set hunger 0
+    #Vegetable stew.
+        &quot;A healthy choice,&quot; he says.
+        *set hunger 0
+    #Nothing, I'm not hungry.
+        &quot;Suit yourself.&quot;
+
+The innkeeper wipes down the counter. &quot;Now, about that room...&quot;
+</code></pre>
+<p><em>In the example above, no matter what you pick, the game continues to "The innkeeper wipes down..."</em></p>
+<h3 id="finishing-a-scene">Finishing a Scene</h3>
+<p>When a chapter is over, use the <code>*finish</code> command. This tells the game to close the current file and load the next file listed in your <code>*scene_list</code> (in startup.txt).</p>
+<pre><code class="language-choicescript">You walk into the sunset. The first adventure is over.
+*finish
+</code></pre>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+    
+  </body>
+</html>

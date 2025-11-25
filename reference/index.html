@@ -1,0 +1,770 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../deployment/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Reference - ChoiceScript Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#part-7-reference" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="ChoiceScript Docs" class="md-header__button md-logo" aria-label="ChoiceScript Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ChoiceScript Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Reference
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="ChoiceScript Docs" class="md-nav__button md-logo" aria-label="ChoiceScript Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ChoiceScript Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stats/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stats
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mechanics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../publishing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Publishing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#17-cheat-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17. Cheat Sheet
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="17. Cheat Sheet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#common-commands-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Commands List
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#math-operators" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Math Operators
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#logic-operators" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Logic Operators
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#18-glossary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18. Glossary
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#17-cheat-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17. Cheat Sheet
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="17. Cheat Sheet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#common-commands-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Commands List
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#math-operators" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Math Operators
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#logic-operators" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Logic Operators
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#18-glossary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18. Glossary
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="part-7-reference">Part 7: Reference</h1>
+<h2 id="17-cheat-sheet">17. Cheat Sheet</h2>
+<h3 id="common-commands-list">Common Commands List</h3>
+<p>A categorized list of the most frequently used commands in ChoiceScript.</p>
+<p><strong>Variable Management</strong></p>
+<ul>
+<li><code>*create [var] [value]</code>: Creates a global variable (use in <code>startup.txt</code> only).</li>
+<li><code>*temp [var] [value]</code>: Creates a temporary variable for the current scene only.</li>
+<li><code>*set [var] [value]</code>: Changes the value of a variable.</li>
+<li><code>*delete [var]</code>: Deletes a temporary variable (rarely used).</li>
+</ul>
+<p><strong>Flow Control</strong></p>
+<ul>
+<li><code>*choice</code>: Starts a branching choice list (requires <code>*goto</code>).</li>
+<li><code>*fake_choice</code>: Starts a branching choice list (allows flow-through, no <code>*goto</code> needed).</li>
+<li><code>*goto [label]</code>: Jumps to a specific label in the same file.</li>
+<li><code>*label [name]</code>: Marks a spot in the code to jump to.</li>
+<li><code>*finish</code>: Ends the current scene and moves to the next file in the <code>*scene_list</code>.</li>
+<li><code>*page_break [text]</code>: Adds a "Next" button and clears the screen.</li>
+<li><code>*line_break</code>: Forces a new line without starting a new paragraph.</li>
+<li><code>*bug [text]</code>: Intentionally crashes the game with an error message (for testing).</li>
+</ul>
+<p><strong>Scene Management</strong></p>
+<ul>
+<li><code>*scene_list</code>: Defines the order of chapter files (use in <code>startup.txt</code>).</li>
+<li><code>*goto_scene [file] [label]</code>: Jumps to a specific file (and optionally a label within it).</li>
+<li><code>*gosub [label]</code>: Jumps to a subroutine and prepares to return.</li>
+<li><code>*gosub_scene [file] [label]</code>: Jumps to a subroutine in another file.</li>
+<li><code>*return</code>: Returns from a subroutine to the point where <code>*gosub</code> was called.</li>
+</ul>
+<p><strong>Logic</strong></p>
+<ul>
+<li><code>*if (condition)</code>: Runs the indented code if true.</li>
+<li><code>*else</code>: Runs if the previous <code>*if</code> was false.</li>
+<li><code>*elseif (condition)</code>: Runs if previous <code>*if</code> was false, but this condition is true.</li>
+<li><code>*selectable_if (condition)</code>: Makes a choice option visible but unclickable if false.</li>
+</ul>
+<p><strong>Display &amp; Stats</strong></p>
+<ul>
+<li><code>*stat_chart</code>: Begins the block to display stats (in <code>choicescript_stats.txt</code>).</li>
+<li><code>*image [source]</code>: Displays an image.</li>
+<li><code>*sound [source]</code>: Plays a sound.</li>
+<li><code>*achievement</code>: Defines an achievement (<code>startup.txt</code> only).</li>
+<li><code>*achieve [codename]</code>: Awards an achievement to the player.</li>
+</ul>
+<h3 id="math-operators">Math Operators</h3>
+<ul>
+<li><code>+</code> (Add)</li>
+<li><code>-</code> (Subtract)</li>
+<li><code>*</code> (Multiply)</li>
+<li><code>/</code> (Divide)</li>
+<li><code>modulo</code> (Returns the remainder of division)</li>
+<li><code>%+</code> (FairMath Add - diminishing returns)</li>
+<li><code>%-</code> (FairMath Subtract - diminishing returns)</li>
+</ul>
+<h3 id="logic-operators">Logic Operators</h3>
+<ul>
+<li><code>=</code> (Equal to)</li>
+<li><code>!=</code> (Not equal to)</li>
+<li><code>&gt;</code> (Greater than)</li>
+<li><code>&gt;=</code> (Greater than or equal to)</li>
+<li><code>&lt;</code> (Less than)</li>
+<li><code>&lt;=</code> (Less than or equal to)</li>
+<li><code>and</code> (Both conditions must be true)</li>
+<li><code>or</code> (At least one condition must be true)</li>
+<li><code>not</code> (Reverses the condition)</li>
+</ul>
+<hr />
+<h2 id="18-glossary">18. Glossary</h2>
+<p>Definitions of common terms used in the ChoiceScript community.</p>
+<p><strong>Boolean</strong>
+A data type that can only be one of two values: <code>true</code> or <code>false</code>. Used for "flags" (e.g., <code>has_met_king</code>, <code>is_poisoned</code>).</p>
+<p><strong>Branching</strong>
+The act of the story splitting into different paths based on player choices. A "wide" game has many branches; a "linear" game has few.</p>
+<p><strong>CSIDE (The ChoiceScript IDE)</strong>
+The unofficial but widely recommended application for writing and testing ChoiceScript games.</p>
+<p><strong>FairMath</strong>
+The proprietary math system in ChoiceScript (<code>%+</code>, <code>%-</code>) that ensures percentage stats never go below 0 or above 100.</p>
+<p><strong>Flow-Through</strong>
+When code continues to the next line automatically. <code>*fake_choice</code> allows flow-through; <code>*choice</code> prevents it (forcing a <code>*goto</code>).</p>
+<p><strong>Indentation</strong>
+The space at the start of a line of code. ChoiceScript uses indentation to know which code belongs to which block (e.g., inside an <code>*if</code> statement or a <code>*choice</code> option). You must be consistent (always use tabs OR always use spaces).</p>
+<p><strong>Label</strong>
+A named "bookmark" in the code (marked by <code>*label</code>). It does not appear to the player but is used by the author to navigate the flow of the game using <code>*goto</code>.</p>
+<p><strong>Nesting</strong>
+Placing one code block inside another. For example, putting an <code>*if</code> statement inside a <code>*choice</code> option. Deep nesting can become hard to read.</p>
+<p><strong>Quicktest</strong>
+An automated tool included with ChoiceScript that scans code for syntax errors and typos. It does not play the game; it only reads the code.</p>
+<p><strong>Randomtest</strong>
+An automated tool that "plays" the game thousands of times by picking random options. It is used to find loop errors and game-crashing bugs.</p>
+<p><strong>String</strong>
+A sequence of text characters. Strings are usually wrapped in quotes (e.g., "Hello World").</p>
+<p><strong>Subroutine</strong>
+A block of reusable code. Instead of writing the same combat calculation 50 times, you write it once as a subroutine and use <code>*gosub</code> to visit it when needed.</p>
+<p><strong>Variable</strong>
+A container for data. It has a name (e.g., <code>strength</code>) and a value (e.g., <code>50</code>). The value can change during the game.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+    
+  </body>
+</html>
