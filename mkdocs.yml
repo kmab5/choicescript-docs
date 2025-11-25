@@ -1,0 +1,12 @@
+site_name: ChoiceScript Docs
+theme:
+    name: material
+nav:
+    - Home: index.md
+    - Basics: basics.md
+    - Logic: logic.md
+    - Stats: stats.md
+    - Advanced: mechanics.md
+    - Publishing: publishing.md
+    - Deployment: deployment.md
+    - Reference: reference.md
